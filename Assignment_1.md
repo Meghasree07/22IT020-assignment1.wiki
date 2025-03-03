@@ -63,13 +63,17 @@
 
 ![image](https://github.com/user-attachments/assets/7c84abf9-f69e-4171-8ca8-a5f6257adb68)
 
-![image](https://github.com/user-attachments/assets/c57ecfc7-d6fa-43a1-aa8e-f2caeae313bb)
+## run the docker file
 
+![image](https://github.com/user-attachments/assets/c57ecfc7-d6fa-43a1-aa8e-f2caeae313bb)
 
 ## docker push the image to docker hub
 
 ![image](https://github.com/user-attachments/assets/e34d627f-fa68-48eb-89e9-646e697d3d0f)
+
 ![image](https://github.com/user-attachments/assets/744cc640-7f25-4bd7-8ad9-0db99dc753a6)
 
 # 3 Get your friend's docker image and create a compose.yml and add the screenshots and commands here. Pls ensure that you tested the app correctly
+
+
 
