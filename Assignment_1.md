@@ -75,5 +75,25 @@
 
 # 3 Get your friend's docker image and create a compose.yml and add the screenshots and commands here. Pls ensure that you tested the app correctly
 
+## code---docker-compose.yml
+
+![image](https://github.com/user-attachments/assets/19c655bc-6b49-43a2-a13b-6e406809fcd0)
+
+## command: docker compose up
+
+![image](https://github.com/user-attachments/assets/8cfefa13-89c4-4a30-b5c6-ee204a621621)
+
+## command: docker compose up -d
+
+![image](https://github.com/user-attachments/assets/affe507b-415d-457a-9e75-b2194ae85089)
+
+## testing in localhost
+![image](https://github.com/user-attachments/assets/f331e67d-95fe-44ea-bd8e-d90d480b9d91)
+
+![image](https://github.com/user-attachments/assets/37916158-cb3e-45aa-b6f7-c424ecb2bbbf)
+
+
+
+
 
 
