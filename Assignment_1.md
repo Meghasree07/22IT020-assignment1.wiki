@@ -51,6 +51,25 @@
 ![image](https://github.com/user-attachments/assets/3692e1dd-b32f-4b1d-9464-77f29be1a50d)
 ![image](https://github.com/user-attachments/assets/64028791-7100-4597-b91d-9a3da6d2f5b4)
 
+# 4 Write Dockerfile for the python file `ml-model.py`. Create image and push to DockerHub `Reg-Number-ml-model(Example: 1214214-ml-model)`
+
+## create dockerfile for ml-model.py
+
+### file name: Dockerfile-ml
+
+![image](https://github.com/user-attachments/assets/9811fe7b-16bb-4f82-90c9-c8629d6f424b)
+
+## build image---command:  docker build -t 22it020-ml-model -f Dockerfile-ml .
+
+![image](https://github.com/user-attachments/assets/7c84abf9-f69e-4171-8ca8-a5f6257adb68)
+
+![image](https://github.com/user-attachments/assets/c57ecfc7-d6fa-43a1-aa8e-f2caeae313bb)
+
+
+## docker push the image to docker hub
+
+![image](https://github.com/user-attachments/assets/e34d627f-fa68-48eb-89e9-646e697d3d0f)
+![image](https://github.com/user-attachments/assets/744cc640-7f25-4bd7-8ad9-0db99dc753a6)
 
 # 3 Get your friend's docker image and create a compose.yml and add the screenshots and commands here. Pls ensure that you tested the app correctly
 
