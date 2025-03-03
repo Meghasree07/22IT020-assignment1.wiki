@@ -34,5 +34,5 @@
 ![image](https://github.com/user-attachments/assets/4bbb5851-1a03-45f0-a3e5-b2122260a12c)
 
 
- 
+# 3 Get your friend's docker image and create a compose.yml and add the screenshots and commands here. Pls ensure that you tested the app correctly
 
