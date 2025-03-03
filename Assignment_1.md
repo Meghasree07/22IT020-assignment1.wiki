@@ -79,11 +79,11 @@
 
 ![image](https://github.com/user-attachments/assets/19c655bc-6b49-43a2-a13b-6e406809fcd0)
 
-## command: docker compose up
+## command: docker-compose up
 
 ![image](https://github.com/user-attachments/assets/8cfefa13-89c4-4a30-b5c6-ee204a621621)
 
-## command: docker compose up -d
+## command: docker-compose up -d
 
 ![image](https://github.com/user-attachments/assets/affe507b-415d-457a-9e75-b2194ae85089)
 
