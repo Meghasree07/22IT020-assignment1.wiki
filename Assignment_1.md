@@ -16,7 +16,7 @@
 ![image](https://github.com/user-attachments/assets/21a13669-d2c2-4bd1-bed6-113a89aca314)
 
 ## Creating a docker container
-###Command: docker run -d -p 5550:5000 22it020-personal-api
+### Command: docker run -d -p 5550:5000 22it020-personal-api
 
 ![image](https://github.com/user-attachments/assets/7ea0a6a8-a41b-4710-b65a-732650b51e54)
 
