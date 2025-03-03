@@ -33,6 +33,24 @@
 
 ![image](https://github.com/user-attachments/assets/4bbb5851-1a03-45f0-a3e5-b2122260a12c)
 
+## Pushing the image to the docker hub
+
+### command: docker login
+
+![image](https://github.com/user-attachments/assets/87482afe-8ce0-4379-897a-cfaeda2acc4a)
+
+###  command: docker tag 22it020-personal-api meghasreek25/22it020-personal-api:latest
+
+![image](https://github.com/user-attachments/assets/2c396f29-fe5a-4309-8ef0-1be67a194bba)
+
+### command: docker push  meghasreek25/22it020-personal-api:latest
+![image](https://github.com/user-attachments/assets/a34f8beb-dc3b-490e-983e-639808c61030)
+
+### search the pushed image--command:  docker search 22it020-personal-api
+
+![image](https://github.com/user-attachments/assets/3692e1dd-b32f-4b1d-9464-77f29be1a50d)
+![image](https://github.com/user-attachments/assets/64028791-7100-4597-b91d-9a3da6d2f5b4)
+
 
 # 3 Get your friend's docker image and create a compose.yml and add the screenshots and commands here. Pls ensure that you tested the app correctly
 
